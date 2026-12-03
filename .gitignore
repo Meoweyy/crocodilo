@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local machine settings
+settings.local.json
+
+# Crocs-provided competition materials: keep out of a public repo
+contents/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/

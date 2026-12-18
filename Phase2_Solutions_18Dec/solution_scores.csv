@@ -1,0 +1,15 @@
+rank,id,pillar,idea,desirability_25,revenue_25,strategic_fit_20,feasibility_15,apac_scalability_15,weighted_score_100,equal_weight_score_100,equal_weight_rank
+1,E2,ENABLER,Build-your-own starter bundles at fixed price tiers + creator looks,4,4,4,5,5,86.0,88.0,1
+2,X1,EXPAND,Universal interchangeable attachment standard (shoe/sandal/bag/phone),4,5,4,3,5,85.0,84.0,2
+3,K1,CONNECT,3-stream drop calendar (fandom / personal identity / community & locality),4,4,4,4,4,80.0,80.0,3
+4,C1,CREATE,Design-your-own Jibbitz (single-unit print bar + element library; online version),4,3,5,3,4,76.0,76.0,4
+5,K2,CONNECT,Community voting + creator submissions (Creator Lab),4,3,5,3,4,76.0,76.0,5
+6,E3,ENABLER,Entry-price value tier vs knockoffs,4,3,3,4,4,71.0,72.0,6
+7,N1,NEW (white space),"Jibbitz capsule machines, JP/SG (licensed IP, published odds)",4,3,3,4,3,68.0,68.0,7
+8,E1,ENABLER,Tiered studios (T1 flagship / T2 charm bar / T3 pop-up),4,3,4,2,3,66.0,64.0,10
+9,C3,CREATE,"Shoelry composition kit (ribbons, chains, pearls, tattoos)",3,3,2,5,4,65.0,68.0,8
+10,X2,EXPAND,Attachment durability upgrade,3,2,4,3,5,65.0,68.0,9
+11,C2,CREATE,AI Style Match (quiz/photo -> charm combo suggestions),3,2,3,4,4,61.0,64.0,11
+12,N2,NEW (white space),'Crocs Certified' compatible-maker licensing (Apple MFi model),2,3,4,2,3,56.0,56.0,12
+13,E4,ENABLER,Charm swap events at pop-ups,3,1,2,5,3,52.0,56.0,13
+14,P1,PARKED (reference),Digital Collection Passport (NFC/QR),2,2,2,2,3,43.0,44.0,14

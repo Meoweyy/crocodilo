@@ -44,3 +44,6 @@ To recalculate by hand after editing inputs in Excel, press Ctrl+Alt+F9. Leave `
 
 - Public sources only. Every figure that is not directly sourced is labelled "Crocsultants estimate".
 - No Crocs competition material (anything under a `contents/` folder or "The Next Expression 2027" files) was opened or used.
+
+## Slides
+- [Deliver_Slides_7-9.pptx](Deliver_Slides_7-9.pptx): slide 7 financials, slide 8 roadmap + gates, slide 9 KPIs + risk heatmap (16:9, editable). Regenerate with `py -3.14 make_slides.py`.
